@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "andrewthetechie/gha-repo-manager",
+    "synced_tag": "v1.8.0",
+    "synced_commit": "7e8c3b19fd1b9dc0c890aa6b92aaadc38df20836",
+    "archived": false
+  }
+}
